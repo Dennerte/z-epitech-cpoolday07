@@ -4,6 +4,11 @@ This exercise organizes reusable C functions into a library under `lib/`, with s
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Reusable C functions organized into a library with shared headers.
+- String concatenation and command-line argument handling.
+
 ## Build and run
 
 From the repository root in a Linux shell, with a C compiler installed:
